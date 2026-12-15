@@ -4,11 +4,11 @@
 
 ## Hi, I'm Neetu
 
-**Full-Stack Developer · I build fast, reliable web apps with TypeScript.**
+**Full-Stack Developer who turns ideas into fast, reliable web apps.**
 
-- ⚛️ React &amp; Next.js on the front end
-- 🛠️ Node.js, NestJS &amp; Express on the back end
-- 🗄️ MongoDB, MySQL &amp; Docker for data and delivery
+- 🎯 Build complete products: interface, API and database
+- ⚡ Focus on clean code, performance and a smooth user experience
+- 🧩 Design clear, well-structured APIs that are easy to build on
 
 ## Tech stack
 
