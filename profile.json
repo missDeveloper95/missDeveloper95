@@ -2,9 +2,9 @@
   "name": "Neetu Arora",
   "first_name": "Neetu",
   "role": "Full-Stack Developer",
-  "headline": "Full-Stack Developer building fast, reliable web applications in TypeScript, from the interface to the database.",
-  "summary": "I design and build complete web products: responsive front ends in React and Next.js, well-structured APIs in Node.js with NestJS and Express, and dependable data layers on MongoDB and MySQL. I care about clean, maintainable code, thoughtful API design and products that feel fast for the people using them.",
-  "bio": "Full-Stack Developer · React, Next.js, Node.js, NestJS · Building fast, reliable web apps in TypeScript",
+  "headline": "Full-Stack Developer · I build fast, reliable web apps with TypeScript.",
+  "summary": "",
+  "bio": "Full-Stack Developer · TypeScript · React · Next.js · Node.js",
   "location": "",
   "links": [],
   "stack": [
@@ -20,10 +20,9 @@
   "contributions": [],
   "now": [],
   "highlights": [
-    "⚛️ **Frontend:** React + Next.js, clean, responsive, accessible UIs",
-    "🛠️ **Backend:** Node.js with NestJS & Express, plus Python when it fits",
-    "🗄️ **Data & delivery:** MongoDB and MySQL, packaged with Docker",
-    "💬 **Talk to me about:** TypeScript, API design, Next.js"
+    "⚛️ React & Next.js on the front end",
+    "🛠️ Node.js, NestJS & Express on the back end",
+    "🗄️ MongoDB, MySQL & Docker for data and delivery"
   ],
   "main_stack": [
     {
