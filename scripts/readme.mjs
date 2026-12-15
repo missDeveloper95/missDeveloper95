@@ -45,7 +45,7 @@ if ((P.stack || []).length) {
   const W = 900, gap = 10, h = 34;
   let x = 0, y = 0;
   const chips = (P.stack || []).map((s) => {
-    const w = tw(s, 14) + 30;
+    const w = Math.ceil(String(s).length * 14 * 0.63) + 36;
     if (x + w > W) { x = 0; y += h + gap; }
     const g = `<g transform="translate(${x} ${y})"><rect width="${w}" height="${h}" rx="8" fill="#ffffff" fill-opacity="0.03" stroke="${C.line}"/><circle cx="14" cy="${h / 2}" r="3.5" fill="${C.acc}"/><text x="24" y="22" style="font:500 14px ${F};fill:${C.text}">${esc(s)}</text></g>`;
     x += w + gap;
