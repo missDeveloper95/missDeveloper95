@@ -4,10 +4,11 @@
 
 ## Hi, I'm Neetu
 
-**I build web apps end to end: the screens people love using, and the APIs and databases that keep them fast.**
+**Full-Stack Developer building fast, reliable web applications in TypeScript, from the interface to the database.**
 
-- 🚀 **5+ years** shipping full-stack products, TypeScript from pixel to database
-- ⚛️ **Frontend:** React + Next.js, clean, responsive, fast
+I design and build complete web products: responsive front ends in React and Next.js, well-structured APIs in Node.js with NestJS and Express, and dependable data layers on MongoDB and MySQL. I care about clean, maintainable code, thoughtful API design and products that feel fast for the people using them.
+
+- ⚛️ **Frontend:** React + Next.js, clean, responsive, accessible UIs
 - 🛠️ **Backend:** Node.js with NestJS &amp; Express, plus Python when it fits
 - 🗄️ **Data &amp; delivery:** MongoDB and MySQL, packaged with Docker
 - 💬 **Talk to me about:** TypeScript, API design, Next.js

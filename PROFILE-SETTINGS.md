@@ -4,7 +4,7 @@
 |---|---|
 | Profile picture | upload `assets/avatar.png` (or your own photo) |
 | Name | Neetu Arora |
-| Bio | Full-Stack Developer · 5+ years · React, Next.js, Node.js, NestJS, Python · TypeScript from UI to database |
+| Bio | Full-Stack Developer · React, Next.js, Node.js, NestJS · Building fast, reliable web apps in TypeScript |
 | Location |  |
 | URL |  |
 | Social: LinkedIn |  |
