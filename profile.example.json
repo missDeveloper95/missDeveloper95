@@ -1,0 +1,21 @@
+{
+  "name": "Your Name",
+  "first_name": "Your Name",
+  "role": "Your role · e.g. Full-stack developer",
+  "headline": "One sentence on what you build and who it helps.",
+  "summary": "Two or three sentences on your experience: the languages and platforms you work in, how long you have been building, and the kind of products you ship.",
+  "bio": "Short GitHub bio, max 160 characters: role · location · what you focus on",
+  "location": "City, Country",
+  "links": [
+    { "type": "web", "label": "your-site.dev", "url": "https://example.com" },
+    { "type": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/" },
+    { "type": "email", "label": "you@example.com", "url": "mailto:you@example.com" }
+  ],
+  "stack": ["TypeScript", "JavaScript", "React", "Node.js", "Python", "SQL", "Git", "Docker"],
+  "projects": [
+    { "name": "project-one", "description": "What it does, in one line, and who it is for.", "url": "https://github.com/missDeveloper95", "tech": ["TypeScript", "React"] },
+    { "name": "project-two", "description": "What problem it solves and the result it produced.", "url": "https://github.com/missDeveloper95", "tech": ["Python", "FastAPI"] }
+  ],
+  "contributions": [],
+  "now": ["What you are learning or building right now"]
+}

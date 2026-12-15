@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-label="missDeveloper95">
+<defs>
+  <linearGradient id="h-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a0e17"/>
+    <stop offset="0.55" stop-color="#0f1729"/>
+    <stop offset="1" stop-color="#0c1d2b"/>
+  </linearGradient>
+  <radialGradient id="h-glow" cx="0.85" cy="0" r="0.8">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="h-area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+  .lab{font:600 11px Inter, -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#8a96a8;letter-spacing:2.4px;}
+  .name{font:700 42px Inter, -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#e6edf3;letter-spacing:-0.5px;}
+  .facts{font:500 14px Inter, -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#8a96a8;}
+  .cap{font:500 11px Inter, -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif;fill:#8a96a8;}
+  .bar{animation:grow 1.2s cubic-bezier(.2,.8,.2,1) .2s both;transform-box:fill-box;transform-origin:left;}
+  .spark{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 1.8s ease-out .4s forwards;}
+  .area{animation:fade 1s ease-out 1.4s both;}
+  @keyframes grow{from{transform:scaleX(0)}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes fade{from{opacity:0}}
+  @media (prefers-reduced-motion: reduce){.bar,.area{animation:none}.spark{animation:none;stroke-dashoffset:0}}
+</style>
+<rect width="900" height="180" rx="18" fill="url(#h-bg)"/>
+  <rect width="900" height="180" rx="18" fill="url(#h-glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="179" rx="17.5" fill="none" stroke="#1f2a3c"/>
+<text x="48" y="54" class="lab">GITHUB PROFILE</text>
+<text x="48" y="100" class="name">missDeveloper95</text>
+<rect x="48" y="114" width="64" height="3" rx="1.5" fill="#38bdf8" class="bar"/>
+<text x="48" y="146" class="facts">1 contribution in the past year  ·  1-day longest streak  ·  0 public repos</text>
+<line x1="555" y1="36" x2="555" y2="144" stroke="#1f2a3c"/>
+<text x="590" y="40" class="lab">WEEKLY ACTIVITY</text>
+<line x1="590" y1="122" x2="850" y2="122" stroke="#1f2a3c"/>
+<path d="M590 122 L613.6 122 L637.3 122 L660.9 122 L684.5 122 L708.2 122 L731.8 122 L755.5 122 L779.1 122 L802.7 122 L826.4 122 L850 52 L850 122 L590 122 Z" fill="url(#h-area)" class="area"/>
+<path d="M590 122 L613.6 122 L637.3 122 L660.9 122 L684.5 122 L708.2 122 L731.8 122 L755.5 122 L779.1 122 L802.7 122 L826.4 122 L850 52" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="spark"/>
+<circle cx="850" cy="52" r="3.5" fill="#38bdf8"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="590" y="146" class="cap">Last 12 weeks · updated Dec 15, 2026</text>
+</svg>
