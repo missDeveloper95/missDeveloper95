@@ -174,7 +174,7 @@ function headerSVG(data, st) {
   const facts = [
     `${st.total.toLocaleString("en-US")} contribution${st.total === 1 ? "" : "s"} in the past year`,
     `${st.longest}-day longest streak`,
-    `${data.repos} public repos`,
+    `${data.repos} public repo${data.repos === 1 ? "" : "s"}`,
   ].join("  ·  ");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(data.login)}">
 <defs>${panelDefs("h")}

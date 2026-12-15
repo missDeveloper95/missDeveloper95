@@ -27,10 +27,10 @@
 <rect width="900" height="180" rx="18" fill="url(#h-bg)"/>
   <rect width="900" height="180" rx="18" fill="url(#h-glow)"/>
   <rect x="0.5" y="0.5" width="899" height="179" rx="17.5" fill="none" stroke="#1f2a3c"/>
-<text x="48" y="54" class="lab">GITHUB PROFILE</text>
-<text x="48" y="100" class="name">missDeveloper95</text>
+<text x="48" y="54" class="lab">FULL-STACK DEVELOPER</text>
+<text x="48" y="100" class="name">Neetu Arora</text>
 <rect x="48" y="114" width="64" height="3" rx="1.5" fill="#38bdf8" class="bar"/>
-<text x="48" y="146" class="facts">3 contributions in the past year  ·  1-day longest streak  ·  1 public repos</text>
+<text x="48" y="146" class="facts">3 contributions in the past year  ·  1-day longest streak  ·  1 public repo</text>
 <line x1="555" y1="36" x2="555" y2="144" stroke="#1f2a3c"/>
 <text x="590" y="40" class="lab">WEEKLY ACTIVITY</text>
 <line x1="590" y1="122" x2="850" y2="122" stroke="#1f2a3c"/>

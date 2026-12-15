@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="missDeveloper95" width="100%"/>
+  <img src="./assets/header.svg" alt="Neetu Arora" width="100%"/>
 </p>
 
 ## Activity

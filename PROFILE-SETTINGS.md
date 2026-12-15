@@ -3,8 +3,8 @@
 | Field | Value |
 |---|---|
 | Profile picture | upload `assets/avatar.png` (or your own photo) |
-| Name |  |
-| Bio |  |
+| Name | Neetu Arora |
+| Bio | Full-Stack Developer |
 | Location |  |
 | URL |  |
 | Social: LinkedIn |  |

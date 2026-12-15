@@ -2,4 +2,4 @@
 <defs><radialGradient id="g" cx="0.3" cy="0.25" r="0.9"><stop offset="0" stop-color="#38bdf8"/><stop offset="0.55" stop-color="#0c4a6e"/><stop offset="1" stop-color="#0a0e17"/></radialGradient></defs>
 <rect width="460" height="460" fill="url(#g)"/>
 <circle cx="230" cy="230" r="170" fill="none" stroke="#7dd3fc" stroke-opacity="0.25" stroke-width="2"/>
-<text x="230" y="278" text-anchor="middle" style="font:700 150px Inter, -apple-system, 'Segoe UI', Ubuntu, Arial, sans-serif;fill:#f0f9ff;letter-spacing:-4px">M</text></svg>
+<text x="230" y="272" text-anchor="middle" style="font:700 132px Inter, -apple-system, 'Segoe UI', Ubuntu, Arial, sans-serif;fill:#f0f9ff;letter-spacing:-4px">NA</text></svg>
