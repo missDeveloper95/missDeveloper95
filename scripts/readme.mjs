@@ -40,22 +40,50 @@ const links = (P.links || []).map((l, i) => {
   return { ...l, file: `link-${i}.svg` };
 });
 
-// ---- tech stack chips ----
-if ((P.stack || []).length) {
-  const W = 900, gap = 10, h = 34;
-  let x = 0, y = 0;
-  const chips = (P.stack || []).map((s) => {
-    const w = Math.ceil(String(s).length * 14 * 0.63) + 36;
-    if (x + w > W) { x = 0; y += h + gap; }
-    const g = `<g transform="translate(${x} ${y})"><rect width="${w}" height="${h}" rx="8" fill="#ffffff" fill-opacity="0.03" stroke="${C.line}"/><circle cx="14" cy="${h / 2}" r="3.5" fill="${C.acc}"/><text x="24" y="22" style="font:500 14px ${F};fill:${C.text}">${esc(s)}</text></g>`;
-    x += w + gap;
-    return g;
-  });
-  const H = y + h + 48;
-  writeFileSync(join(OUT, "stack.svg"), `<svg xmlns="http://www.w3.org/2000/svg" width="${W + 48}" height="${H}" viewBox="0 0 ${W + 48} ${H}" role="img" aria-label="Tech stack">
+// ---- tech stack: featured main stack + "also work with" chips ----
+if ((P.main_stack || []).length || (P.stack || []).length) {
+  const W = 948, pad = 28, inner = W - 2 * pad;
+  const main = P.main_stack || [];
+  let y = pad;
+  let body = "";
+  if (main.length) {
+    body += `<text x="${pad}" y="${y + 12}" class="lab">Main stack</text>`;
+    y += 28;
+    const gap = 14, cw = Math.floor((inner - gap * (main.length - 1)) / main.length), ch = 124;
+    body += main.map((m, i) => {
+      const x = pad + i * (cw + gap);
+      return `<g transform="translate(${x} ${y})" class="card" style="animation-delay:${0.12 * i}s">
+  <rect width="${cw}" height="${ch}" rx="14" fill="#ffffff" fill-opacity="0.035" stroke="${C.line}"/>
+  <rect x="0.5" y="0.5" width="${cw - 1}" height="3" rx="1.5" fill="${esc(m.color)}" opacity="0.9"/>
+  <rect x="18" y="20" width="42" height="42" rx="11" fill="${esc(m.color)}"/>
+  <text x="39" y="47" text-anchor="middle" style="font:800 15px ${F};fill:${esc(m.ink || "#fff")}">${esc(m.badge)}</text>
+  <text x="18" y="90" style="font:700 16px ${F};fill:${C.text}">${esc(m.name)}</text>
+  <text x="18" y="110" style="font:500 12px ${F};fill:${C.muted}">${esc(m.sub)}</text>
+</g>`;
+    }).join("");
+    y += ch + 26;
+  }
+  if ((P.stack || []).length) {
+    body += `<text x="${pad}" y="${y + 12}" class="lab">Also work with</text>`;
+    y += 26;
+    const h = 34, gap = 10;
+    let x = 0, row = 0;
+    const chips = P.stack.map((s) => {
+      const w = Math.ceil(String(s).length * 14 * 0.63) + 36;
+      if (x + w > inner) { x = 0; row++; }
+      const g = `<g transform="translate(${pad + x} ${y + row * (h + gap)})"><rect width="${w}" height="${h}" rx="8" fill="#ffffff" fill-opacity="0.03" stroke="${C.line}"/><circle cx="14" cy="${h / 2}" r="3.5" fill="${C.acc}"/><text x="24" y="22" style="font:500 14px ${F};fill:${C.text}">${esc(s)}</text></g>`;
+      x += w + gap;
+      return g;
+    });
+    body += chips.join("");
+    y += (row + 1) * (h + gap) - gap;
+  }
+  const H = y + pad;
+  writeFileSync(join(OUT, "stack.svg"), `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tech stack">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.bg0}"/><stop offset="0.6" stop-color="${C.bg1}"/><stop offset="1" stop-color="${C.bg2}"/></linearGradient></defs>
-<rect width="${W + 48}" height="${H}" rx="18" fill="url(#g)"/><rect x=".5" y=".5" width="${W + 47}" height="${H - 1}" rx="17.5" fill="none" stroke="#1f2a3c"/>
-<g transform="translate(24 24)">${chips.join("")}</g></svg>`);
+<style>.lab{font:600 12px ${F};fill:${C.muted};letter-spacing:.4px}.card{animation:up .8s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(10px)}}@media (prefers-reduced-motion: reduce){.card{animation:none}}</style>
+<rect width="${W}" height="${H}" rx="18" fill="url(#g)"/><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="17.5" fill="none" stroke="#1f2a3c"/>
+${body}</svg>`);
 }
 
 // ---- project cards ----
@@ -105,7 +133,7 @@ ${P.contributions.map((c) => `<tr><td><a href="${esc(c.url)}">${esc(c.project)}<
 `
   : "";
 const sec = (cond, text) => (cond ? text + "\n" : "");
-const intro = P.headline || P.summary;
+const intro = P.headline || P.summary || (P.highlights || []).length;
 const md = `<p align="center">
   ${img("header.svg", P.name || LOGIN)}
 </p>
@@ -114,9 +142,9 @@ ${sec(links.length, `<p align="center">
   ${links.map((l) => `<a href="${esc(l.url)}">${img(l.file, l.label, "auto")}</a>`).join("\n  ")}
 </p>
 `)}${sec(intro, `## Hi, I'm ${esc(P.first_name || P.name || LOGIN)}
-${P.headline ? `\n**${esc(P.headline)}**\n` : ""}${P.summary ? `\n${esc(P.summary)}\n` : ""}`)}${sec((P.stack || []).length, `## Tech stack
+${P.headline ? `\n**${esc(P.headline)}**\n` : ""}${P.summary ? `\n${esc(P.summary)}\n` : ""}${(P.highlights || []).length ? `\n${P.highlights.map((h) => `- ${esc(h).replace(/\*\*(.+?)\*\*/g, "**$1**")}`).join("\n")}\n` : ""}`)}${sec((P.stack || []).length || (P.main_stack || []).length, `## Tech stack
 
-<p align="center">${img("stack.svg", "Tech stack: " + (P.stack || []).join(", "))}</p>
+<p align="center">${img("stack.svg", "Tech stack: " + [...(P.main_stack || []).map((m) => m.name), ...(P.stack || [])].join(", "))}</p>
 `)}${sec(projects.length, `## Featured projects
 
 <p align="center">

@@ -2,27 +2,58 @@
   "name": "Neetu Arora",
   "first_name": "Neetu",
   "role": "Full-Stack Developer",
-  "headline": "Full-stack developer building fast, reliable web apps in TypeScript, from the interface to the database.",
-  "summary": "I have spent 5+ years building web products end to end: React and Next.js on the front end, Node.js (NestJS, Express) and Python behind REST APIs, MongoDB and MySQL for data, and Docker to ship it.",
+  "headline": "I build web apps end to end: the screens people love using, and the APIs and databases that keep them fast.",
+  "summary": "",
   "bio": "Full-Stack Developer · 5+ years · React, Next.js, Node.js, NestJS, Python · TypeScript from UI to database",
   "location": "",
   "links": [],
   "stack": [
-    "TypeScript",
     "JavaScript",
-    "React",
-    "Next.js",
     "HTML & CSS",
-    "Node.js",
-    "NestJS",
     "Express",
     "Python",
     "REST APIs",
-    "MongoDB",
     "MySQL",
     "Docker"
   ],
   "projects": [],
   "contributions": [],
-  "now": []
+  "now": [],
+  "highlights": [
+    "🚀 **5+ years** shipping full-stack products, TypeScript from pixel to database",
+    "⚛️ **Frontend:** React + Next.js, clean, responsive, fast",
+    "🛠️ **Backend:** Node.js with NestJS & Express, plus Python when it fits",
+    "🗄️ **Data & delivery:** MongoDB and MySQL, packaged with Docker",
+    "💬 **Talk to me about:** TypeScript, API design, Next.js"
+  ],
+  "main_stack": [
+    {
+      "name": "TypeScript",
+      "sub": "Language",
+      "badge": "TS",
+      "color": "#3178c6",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "React · Next.js",
+      "sub": "Frontend",
+      "badge": "</>",
+      "color": "#61dafb",
+      "ink": "#0b1220"
+    },
+    {
+      "name": "Node.js · NestJS",
+      "sub": "Backend",
+      "badge": "{ }",
+      "color": "#3c873a",
+      "ink": "#ffffff"
+    },
+    {
+      "name": "MongoDB",
+      "sub": "Database",
+      "badge": "DB",
+      "color": "#47a248",
+      "ink": "#ffffff"
+    }
+  ]
 }
