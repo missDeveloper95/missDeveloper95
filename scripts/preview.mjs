@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, cpSync, readdirSync } from "nod
 
 const P = JSON.parse(readFileSync("profile.json", "utf8"));
 const LOGIN = "missDeveloper95";
-const md = readFileSync("README.md", "utf8");
+const md = readFileSync("README.md", "utf8").replace(/\r\n/g, "\n");
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 // tiny markdown -> html for the subset README.md uses
