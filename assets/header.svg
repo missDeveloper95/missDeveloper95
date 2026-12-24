@@ -37,5 +37,5 @@
 <path d="M590 122 L613.6 122 L637.3 122 L660.9 122 L684.5 122 L708.2 122 L731.8 122 L755.5 122 L779.1 122 L802.7 122 L826.4 52 L850 122 L850 122 L590 122 Z" fill="url(#h-area)" class="area"/>
 <path d="M590 122 L613.6 122 L637.3 122 L660.9 122 L684.5 122 L708.2 122 L731.8 122 L755.5 122 L779.1 122 L802.7 122 L826.4 52 L850 122" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="spark"/>
 <circle cx="850" cy="122" r="3.5" fill="#38bdf8"><animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/></circle>
-<text x="590" y="146" class="cap">Last 12 weeks · updated Dec 23, 2026</text>
+<text x="590" y="146" class="cap">Last 12 weeks · updated Dec 24, 2026</text>
 </svg>
